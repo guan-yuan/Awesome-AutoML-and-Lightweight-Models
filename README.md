@@ -242,6 +242,9 @@ This repo is aimed to provide the info for AutoML research (especially for the l
 - [On Hyperparameter Optimization of Machine Learning Algorithms: Theory and Practice](https://arxiv.org/abs/2007.15745) | [**Neurocomputing 2020**]
   + [LiYangHart/Hyperparameter-Optimization-of-Machine-Learning-Algorithms](https://github.com/LiYangHart/Hyperparameter-Optimization-of-Machine-Learning-Algorithms)
 
+- [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html) | [**JMLR 2026**]
+  + [LuyangFang/KCas](https://github.com/LuyangFang/KCas)
+
 ### **[Projects]**
 - [BoTorch](https://botorch.org/) | [PyTorch]
 - [Ax (Adaptive Experimentation Platform)](https://ax.dev/) | [PyTorch]
